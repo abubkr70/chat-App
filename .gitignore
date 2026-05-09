@@ -1,0 +1,18 @@
+
+# Node modules — bahut badi hoti hai, zaroorat nahi upload ki
+node_modules/
+*/node_modules/
+
+# Environment variables — secret hai, kabhi upload mat karo
+.env
+backend/.env
+
+# React build folder
+frontend/build/
+
+# OS ki apni files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
